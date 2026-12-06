@@ -1,0 +1,6 @@
+{
+  "name": "Photos Splitter & Watermarker",
+  "description": "Professional photo watermarking, automated two-party album splitting, Google Drive & Google Picker photo importing, culling trash bin, and high-resolution export studio for photographers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
